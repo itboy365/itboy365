@@ -1,4 +1,4 @@
-<div align="center"> <img src="./banner.svg" width="900" alt="itboy365 banner"/> <br> <img src="https://github-readme-stats.vercel.app/profile/itboy365?theme=radical&hide_title=true" width="380" alt="itboy365 stats"/> <br>
+<div align="center"> <img src="https://raw.githubusercontent.com/itboy365/itboy365/main/banner.svg" width="900" alt="itboy365 banner"/> <br> <img src="https://github-readme-stats.vercel.app/profile/itboy365?theme=radical&hide_title=true" width="380" alt="itboy365 stats"/> <br>
 StarStarStarStarStarStar
 
 <br>
