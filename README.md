@@ -2,117 +2,77 @@
   <img src="assets/banner-dark.svg" width="100%" alt="itboy365 banner" />
 </div>
 
-<div align="center">
+# iTboy
 
-<pre style="line-height:1.1;font-size:13px">
-██╗████████╗██████╗  ██████╗ ██╗   ██╗███████╗
-██║╚══██╔══╝██╔══██╗██╔═══██╗╚██╗ ██╔╝██╔════╝
-██║   ██║   ██████╔╝██║   ██║ ╚████╔╝ █████╗
-██║   ██║   ██╔══██╗██║   ██║  ╚██╔╝  ██╔══╝
-██║   ██║   ██████╔╝╚██████╔╝   ██║   ███████╗
-╚═╝   ╚═╝   ╚═════╝  ╚═════╝    ╚═╝   ╚══════╝
-</pre>
+**Indie developer from Baoding, China. Building on the web since 2018 — 8 years in. I build small tools that actually ship.**
+**独立开发者，河北保定。2018 年开始做网站，到现在 8 年，只做能跑起来、能一直用的小工具。**
 
-### 独立开发者 · 数字造物者
-### Indie Developer · Digital Maker
+> Ship small. Ship clean. Ship things that last.
+> 用最少依赖，造最顺手的工具。
 
-**用最少依赖，造最顺手的工具。**  
-*Ship small. Ship clean. Ship things that last.*
+I work where information gets messy — news, prices, markets, your own time — and I make it readable in one glance.
+我做的是信息整理：新闻、金价、行情、还有你自己的人生进度，散落的东西，整理清楚，一眼看完。
 
-<br/>
-
-<img src="https://img.shields.io/badge/●-ONLINE-3fb950?style=for-the-badge&labelColor=0d1117" alt="online" />
-<img src="https://img.shields.io/badge/LOCATION-Baoding%2C%20CN-58a6ff?style=for-the-badge&labelColor=0d1117" alt="location" />
-<img src="https://img.shields.io/badge/FOCUS-Frontend%20%7C%20Quant%20%7C%20Identity-2ea043?style=for-the-badge&labelColor=0d1117" alt="focus" />
-
-</div>
+<p align="center">
+  <a href="https://itboy.top">itboy.top</a> ·
+  <a href="https://github.com/itboy365">GitHub</a> ·
+  <a href="mailto:admin@itboy.top">admin@itboy.top</a>
+</p>
 
 ---
 
-## 🛰️ 作品 / Selected Works
+## Selected Work / 精选作品
 
-> 从零依赖的小工具，到自托管的全栈系统。
-> From zero-dependency utilities to self-hosted full-stack systems.
+Six public repositories. Every one ships, every one has a live demo or a working deploy — except the quant workbench, which is source-only by design.
+六个公开仓库，每一个都能跑、每一个都有在线演示或可用部署，量化工作台除外，它本身就是源码项目。
 
-**⏳ life-timer** · 生命计时面板 / Life dashboard  
-精确年龄、人生进度、生日倒计时、生命周历。纯前端实现。  
-`HTML` `CSS` `JavaScript` · [Demo](https://itboy365.github.io/life-timer/) · [Source](https://github.com/itboy365/life-timer)
+| Project / 项目 | What it does / 是什么 | Links / 链接 |
+| :--- | :--- | :--- |
+| **⏳ life-timer**<br>生命计时面板 / Life dashboard | Exact age, life progress, birthday countdown, and a life calendar. Pure frontend, zero dependencies.<br>精确年龄、人生进度、生日倒计时、生命周历。纯前端，零依赖。 | [Demo](https://itboy365.github.io/life-timer/) · [Source](https://github.com/itboy365/life-timer) |
+| **🎆 yanhua**<br>交互式烟花模拟 / Canvas fireworks | A playable fireworks simulator. Particle system, gravity, and trails — hand-built in Canvas, no libraries.<br>能上手玩的烟花模拟：粒子系统、重力、拖尾，纯 Canvas 手搓，没有第三方库。 | [Demo](https://itboy365.github.io/yanhua/) · [Source](https://github.com/itboy365/yanhua) |
+| **🌐 itboy**<br>个人主页站 / Personal homepage | My home on the web. All projects and notes, behind one front door.<br>我的网上主页：所有项目与笔记，一个入口。 | [Live](https://itboy.top) · [Source](https://github.com/itboy365/itboy) |
+| **💳 jiaquan**<br>数字名片 / Digital business card | A quiet digital business card for indie developers. No noise, just the essentials.<br>一张安静的数字名片，给独立开发者做的，只留必要的信息。 | [Demo](https://itboy365.github.io/jiaquan/) · [Source](https://github.com/itboy365/jiaquan) |
+| **🚪 itboy-portal**<br>每日门户 / Daily portal | A static portal that updates daily. Subscriptions, trends, and gold prices, ready every morning.<br>每日自动更新的静态门户：订阅、趋势、金价，早上起来就有了。 | [Demo](https://itboy365.github.io/itboy-portal/) · [Source](https://github.com/itboy365/itboy-portal) |
+| **📈 ashare-quant-workbench**<br>A股量化工作台 / A-share quant workbench | A self-hosted quant workbench for A-shares. Docker one-command deploy, strategy resonance, risk control, AI reports, and MCP.<br>自托管 A股量化工作台：Docker 一键部署、策略共振、风控、AI 报告、MCP。 | [Source](https://github.com/itboy365/ashare-quant-workbench) |
 
-**🎆 yanhua** · 交互式烟花模拟 / Canvas fireworks  
-粒子系统、重力、拖尾物理。纯 Canvas 手搓。  
-`Canvas` `JavaScript` · [Demo](https://itboy365.github.io/yanhua/) · [Source](https://github.com/itboy365/yanhua)
-
-**🌐 itboy** · 个人主页站 / Personal homepage  
-项目聚合与笔记沉淀。  
-`Web` · [Live](https://itboy.top) · [Source](https://github.com/itboy365/itboy)
-
-**💳 jiaquan** · 数字名片 / Digital business card  
-面向独立开发者的安静名片。  
-`Frontend` · [Demo](https://itboy365.github.io/jiaquan/) · [Source](https://github.com/itboy365/jiaquan)
-
-**🚪 itboy-portal** · 每日门户 / Daily portal  
-每日更新的静态门户，聚合订阅、趋势与金价。  
-`Automation` `Static` · [Demo](https://itboy365.github.io/itboy-portal/) · [Source](https://github.com/itboy365/itboy-portal)
-
-**📈 ashare-quant-workbench** · A股量化工作台 / A-share quant workbench  
-Docker 一键部署、策略共振、风控、AI 报告与 MCP。  
-`Docker` `Python` `AI` `MCP` · [Source](https://github.com/itboy365/ashare-quant-workbench)
+**Stack / 技术栈:** HTML · CSS · JavaScript · Python · Docker · Flask
 
 ---
 
-## 🧰 技术栈 / Stack
+## How I Build / 我的做法
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-
-</div>
-
----
-
-## ⚙️ 信条 / Principles
-
-| 中文 | English |
+| Principle / 信条 | What it means in practice / 落地 |
 | :--- | :--- |
-| **结构清晰** — 目录、命名、边界一目了然 | **Clear structure** — obvious dirs, naming & boundaries |
-| **依赖可控** — 能少一个依赖就少一个 | **Controllable deps** — fewer is better |
-| **文档可读** — 半年后的自己也能看懂 | **Readable docs** — for my future self |
-| **零依赖优先** — 能用原生就不上框架 | **Zero-dep first** — native over frameworks |
-| **自托管优先** — 数据与部署尽量自己掌握 | **Self-hosted first** — own your data |
+| **Clear structure** / 结构清晰 | Directories, naming, and boundaries are obvious at a glance. 目录、命名、边界，一目了然。 |
+| **Controllable dependencies** / 依赖可控 | Fewer is better. If a dependency doesn't earn its place, it goes. 能少一个依赖，就少一个。 |
+| **Readable docs** / 文档可读 | Written for my future self, six months from now. 写给半年后的自己看。 |
+| **Zero-dependency first** / 零依赖优先 | Native over frameworks, whenever the job allows it. 能用原生，就不上框架。 |
+| **Self-hosted first** / 自托管优先 | Own your data, own your deploy. 数据与部署，尽量自己掌握。 |
 
 ---
 
-## 📊 数据 / Stats
+## Stats / 数据
 
-<div align="center">
-
-<img src="https://img.shields.io/github/followers/itboy365?style=for-the-badge&logo=github&label=Followers&color=3fb950&labelColor=0d1117" alt="Followers" />
-<img src="https://img.shields.io/github/stars/itboy365?style=for-the-badge&logo=github&label=Stars&color=58a6ff&labelColor=0d1117" alt="Stars" />
-<img src="https://img.shields.io/github/contributors/itboy365/itboy365?style=for-the-badge&logo=github&label=Contributors&color=2ea043&labelColor=0d1117" alt="Contributors" />
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=itboy365&label=PROFILE%20VIEWS&color=3fb950&style=for-the-badge" alt="Profile views" />
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=itboy365&show_icons=true&theme=default&hide_border=true" alt="itboy365 GitHub stats" />
+</p>
 
 ---
 
-## 📡 联系 / Contact
+## Contact / 联系
 
-有想法？开个 Issue 聊聊。  
 Got an idea? Open an issue and say hi.
+有想法？开个 Issue 聊聊。
 
-**[GitHub Issue](https://github.com/itboy365/itboy365/issues)** · **[itboy.top](https://itboy.top)**
+**[GitHub Issue](https://github.com/itboy365/itboy365/issues)** · **[itboy.top](https://itboy.top)** · **admin@itboy.top**
 
 ---
 
 <div align="center">
+
+**BUILD · SHIP · REPEAT**
+
+*Keep shipping. Keep building.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:3fb950&height=90&section=footer&text=BUILD%20%C2%B7%20SHIP%20%C2%B7%20REPEAT&fontColor=ffffff&fontSize=15&animation=fadeIn&fontAlignY=60" width="100%" alt="footer" />
 
