@@ -57,8 +57,8 @@ Daily 60s, AI news, Weibo and Zhihu trends, IT news, gold prices, lunar calendar
 
 ## Selected Work / 精选作品
 
-Three projects, kept on purpose. More on [jiaquan.top](https://jiaquan.top).
-只留三个，更多在我的数字名片 [jiaquan.top](https://jiaquan.top) 上。
+Three projects, kept on purpose.
+只留三个。
 
 | Project / 项目 | What it does / 是什么 | Links / 链接 |
 | :--- | :--- | :--- |
