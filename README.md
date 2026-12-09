@@ -21,18 +21,49 @@ I work where information gets messy — news, prices, markets, your own time —
 
 ---
 
+## Featured / 代表作
+
+### 便民导航 · henlihai.cn
+
+**把官方入口，一站找全。Every official gateway, in one place.**
+
+24 个分类 · 141 个官方入口 · 纯公益 · 极简政务风
+24 categories · 141 official entry points · Non-commercial · Minimal, civic design
+
+国家政务服务平台、12306、学信网、国家医保服务平台、信用中国、交管 12123……这些天天要找的官方入口，都在这里，一点就进。不用再去搜索引擎里翻广告、辨真假。
+
+拼音首字母搜索，输入 `zyzf` 就能找到「政务综合」；`Ctrl` / `Cmd` + `K` 全局搜索，支持模糊匹配与键盘导航。首屏直接出内容，深色 / 浅色主题，完整键盘操作，0 广告，0 弹窗。
+
+The official entry points you need every day — government services, 12306, academic records, healthcare, credit, traffic — are here, one click away. No search ads, no look-alike sites.
+
+Pinyin-initial search, global search with `Ctrl` / `Cmd` + `K`, fast first paint, dark and light themes, full keyboard operability. Zero ads, zero pop-ups.
+
+这不是赚钱的项目，是长期认真做的公益站。
+Not a commercial project. A long-term, seriously maintained public service.
+
+**[henlihai.cn →](https://henlihai.cn)**
+
+### 每日信息聚合 · www.itboy.top
+
+**60 秒读懂世界，每日自动更新。60 seconds to catch up on the world, updated daily.**
+
+每日 60 秒、AI 资讯、微博热搜、知乎话题、IT 资讯、黄金价格、农历、历史上的今天、必应每日壁纸……涵盖资讯、热搜、社区、影音五大类，纯静态，无广告、无弹窗、无登录，打开即读。
+
+Daily 60s, AI news, Weibo and Zhihu trends, IT news, gold prices, lunar calendar, today in history, Bing daily wallpaper — five sections, fully static, no ads, no pop-ups, no login.
+
+**[www.itboy.top →](https://www.itboy.top)**
+
+---
+
 ## Selected Work / 精选作品
 
-Six public repositories. Every one ships, every one has a live demo or a working deploy — except the quant workbench, which is source-only by design.
-六个公开仓库，每一个都能跑、每一个都有在线演示或可用部署，量化工作台除外，它本身就是源码项目。
+Three projects, kept on purpose. More on [jiaquan.top](https://jiaquan.top).
+只留三个，更多在我的数字名片 [jiaquan.top](https://jiaquan.top) 上。
 
 | Project / 项目 | What it does / 是什么 | Links / 链接 |
 | :--- | :--- | :--- |
 | **⏳ life-timer**<br>生命计时面板 / Life dashboard | Exact age, life progress, birthday countdown, and a life calendar. Pure frontend, zero dependencies.<br>精确年龄、人生进度、生日倒计时、生命周历。纯前端，零依赖。 | [Demo](https://itboy365.github.io/life-timer/) · [Source](https://github.com/itboy365/life-timer) |
 | **🎆 yanhua**<br>交互式烟花模拟 / Canvas fireworks | A playable fireworks simulator. Particle system, gravity, and trails — hand-built in Canvas, no libraries.<br>能上手玩的烟花模拟：粒子系统、重力、拖尾，纯 Canvas 手搓，没有第三方库。 | [Demo](https://itboy365.github.io/yanhua/) · [Source](https://github.com/itboy365/yanhua) |
-| **🌐 itboy**<br>个人主页站 / Personal homepage | My home on the web. All projects and notes, behind one front door.<br>我的网上主页：所有项目与笔记，一个入口。 | [Live](https://itboy.top) · [Source](https://github.com/itboy365/itboy) |
-| **💳 jiaquan**<br>数字名片 / Digital business card | A quiet digital business card for indie developers. No noise, just the essentials.<br>一张安静的数字名片，给独立开发者做的，只留必要的信息。 | [Demo](https://itboy365.github.io/jiaquan/) · [Source](https://github.com/itboy365/jiaquan) |
-| **🚪 itboy-portal**<br>每日门户 / Daily portal | A static portal that updates daily. Subscriptions, trends, and gold prices, ready every morning.<br>每日自动更新的静态门户：订阅、趋势、金价，早上起来就有了。 | [Demo](https://itboy365.github.io/itboy-portal/) · [Source](https://github.com/itboy365/itboy-portal) |
 | **📈 ashare-quant-workbench**<br>A股量化工作台 / A-share quant workbench | A self-hosted quant workbench for A-shares. Docker one-command deploy, strategy resonance, risk control, AI reports, and MCP.<br>自托管 A股量化工作台：Docker 一键部署、策略共振、风控、AI 报告、MCP。 | [Source](https://github.com/itboy365/ashare-quant-workbench) |
 
 **Stack / 技术栈:** HTML · CSS · JavaScript · Python · Docker · Flask
@@ -67,13 +98,3 @@ Got an idea? Open an issue and say hi.
 **[GitHub Issue](https://github.com/itboy365/itboy365/issues)** · **[itboy.top](https://itboy.top)** · **admin@itboy.top**
 
 ---
-
-<div align="center">
-
-**BUILD · SHIP · REPEAT**
-
-*Keep shipping. Keep building.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:3fb950&height=90&section=footer&text=BUILD%20%C2%B7%20SHIP%20%C2%B7%20REPEAT&fontColor=ffffff&fontSize=15&animation=fadeIn&fontAlignY=60" width="100%" alt="footer" />
-
-</div>
