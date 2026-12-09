@@ -82,14 +82,6 @@ Three projects, kept on purpose.
 
 ---
 
-## Stats / 数据
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itboy365&show_icons=true&theme=default&hide_border=true" alt="itboy365 GitHub stats" />
-</p>
-
----
-
 ## Contact / 联系
 
 Got an idea? Open an issue and say hi.
