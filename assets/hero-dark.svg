@@ -1,0 +1,122 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="itboy365 — independent developer, Baoding, China">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#07090D"/>
+      <stop offset="0.55" stop-color="#0A0E14"/>
+      <stop offset="1" stop-color="#0D131B"/>
+    </linearGradient>
+    <linearGradient id="title" x1="70" y1="130" x2="540" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#D8E5EF"/>
+      <stop offset="1" stop-color="#6FE7F5"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="72" y1="0" x2="208" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF4438"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="130" y1="-75" x2="0" y2="-150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ring2" x1="-110" y1="-19" x2="-56" y2="97" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF4438"/>
+      <stop offset="1" stop-color="#FF4438" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="0" y1="96" x2="0" y2="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF4438" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF4438"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF4438" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FF4438" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#161D26" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)" opacity="0.5"/>
+  <ellipse cx="1010" cy="205" rx="300" ry="240" fill="url(#glowC)"/>
+  <ellipse cx="110" cy="405" rx="330" ry="180" fill="url(#glowR)"/>
+
+  <!-- HUD frame brackets -->
+  <g stroke="#25313D" stroke-width="1.5" fill="none">
+    <path d="M28 56V28H56"/>
+    <path d="M1144 28H1172V56"/>
+    <path d="M28 364V392H56"/>
+    <path d="M1144 392H1172V364"/>
+  </g>
+
+  <!-- header -->
+  <text x="60" y="63" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#5E7082">PROFILE // ITBOY365</text>
+  <text x="1140" y="63" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.5" fill="#5E7082">BAODING · CN · UTC+8</text>
+
+  <!-- left accent rule -->
+  <rect x="46" y="126" width="2" height="170" fill="url(#accent)" opacity="0.9"/>
+
+  <!-- identity -->
+  <text x="70" y="198" font-family="Inter, 'Helvetica Neue', Arial, 'PingFang SC', sans-serif" font-size="88" font-weight="800" letter-spacing="1" fill="url(#title)">ITBOY365</text>
+  <rect x="72" y="220" width="136" height="3" fill="url(#accent)"/>
+
+  <text x="72" y="258" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="1.8" fill="#A9B8C6">INDEPENDENT DEVELOPER — SMALL TOOLS THAT LAST</text>
+  <text x="72" y="290" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" letter-spacing="1" fill="#7C8B9A">独立开发者 · 八年 · 只做能长期运行的小工具</text>
+
+  <text x="72" y="336" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" letter-spacing="0.8" fill="#22D3EE"><tspan fill="#FF4438">$</tspan> deploy --self-hosted --zero-dependency</text>
+
+  <text x="60" y="396" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#46545F">© 2026 · ITBOY.TOP · BUILT BY HAND</text>
+  <text x="1140" y="396" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6" fill="#46545F">SESSION 2018—2026 · 8Y</text>
+
+  <!-- orbital HUD -->
+  <g transform="translate(975 215)">
+    <circle r="150" stroke="#22303F" stroke-width="1" stroke-dasharray="2 7"/>
+    <circle r="112" stroke="#1A242E" stroke-width="1"/>
+    <line x1="-172" y1="0" x2="172" y2="0" stroke="#111A23" stroke-width="1" stroke-dasharray="1 9"/>
+    <line x1="0" y1="-172" x2="0" y2="172" stroke="#111A23" stroke-width="1" stroke-dasharray="1 9"/>
+
+    <g stroke="#2E3D4B" stroke-width="1">
+      <line x1="158" y1="0" x2="166" y2="0"/>
+      <line x1="111.7" y1="111.7" x2="117.4" y2="117.4"/>
+      <line x1="0" y1="158" x2="0" y2="166"/>
+      <line x1="-111.7" y1="111.7" x2="-117.4" y2="117.4"/>
+      <line x1="-158" y1="0" x2="-166" y2="0"/>
+      <line x1="-111.7" y1="-111.7" x2="-117.4" y2="-117.4"/>
+      <line x1="0" y1="-158" x2="0" y2="-166"/>
+      <line x1="111.7" y1="-111.7" x2="117.4" y2="-117.4"/>
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      <path d="M0 -150 A150 150 0 0 1 129.9 -75" stroke="url(#ring)" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="129.9" cy="-75" r="3" fill="#22D3EE"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
+      <path d="M-56 97 A112 112 0 0 1 -110.3 -19.45" stroke="url(#ring2)" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="-110.3" cy="-19.45" r="3" fill="#FF4438"/>
+    </g>
+
+    <line x1="-54" y1="97" x2="54" y2="97" stroke="#2A3744" stroke-width="1"/>
+
+    <g fill="url(#bars)">
+      <rect x="-46" y="76" width="12" height="20" rx="1"/>
+      <rect x="-26" y="66" width="12" height="30" rx="1"/>
+      <rect x="-6" y="52" width="12" height="44" rx="1"/>
+      <rect x="14" y="38" width="12" height="58" rx="1"/>
+      <rect x="34" y="22" width="12" height="74" rx="1"/>
+    </g>
+
+    <circle r="16" fill="#22D3EE" opacity="0.1">
+      <animate attributeName="r" values="8;24;8" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.24;0;0.24" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4.5" fill="#22D3EE"/>
+  </g>
+</svg>
