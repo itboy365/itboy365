@@ -29,13 +29,15 @@ I work where information gets messy — news, prices, markets, your own time —
   </picture>
 </div>
 
-## 01 · Featured Work / 代表作
+<code>01 / FEATURED</code>
 
-### henlihai.cn · 便民导航
+## 代表作 · Featured Work
 
-**把官方入口，一站找全。** Every official gateway, in one place.
+### henlihai.cn / 便民导航
 
 `PUBLIC SERVICE` · `24 CATEGORIES` · `141 OFFICIAL ENTRY POINTS` · `NON-COMMERCIAL`
+
+**把官方入口，一站找全。** Every official gateway, in one place.
 
 国家政务服务平台、12306、学信网、国家医保服务平台、信用中国、交管 12123……这些每天都要找的官方入口，全在这里，一点就进。不用去搜索结果里翻广告、辨真假。
 
@@ -50,11 +52,11 @@ Not a commercial project — a public service, maintained for the long run.
 
 **[henlihai.cn →](https://henlihai.cn)**
 
-### www.itboy.top · 每日信息聚合
-
-**60 秒读懂世界，每日自动更新。** Sixty seconds to catch up, updated daily.
+### www.itboy.top / 每日信息聚合
 
 `DAILY BRIEFING` · `FULLY STATIC` · `NO LOGIN` · `AUTO-UPDATE`
+
+**60 秒读懂世界，每日自动更新。** Sixty seconds to catch up, updated daily.
 
 每日 60 秒、AI 资讯、微博热搜、知乎话题、IT 资讯、黄金价格、农历、历史上的今天、必应每日壁纸……涵盖资讯、热搜、社区、影音五大类。纯静态，无广告、无弹窗、无登录，打开即读。
 
@@ -62,72 +64,74 @@ Daily 60s, AI news, Weibo and Zhihu trends, IT news, gold prices, lunar calendar
 
 **[www.itboy.top →](https://www.itboy.top)**
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img src="assets/divider-dark.svg" width="100%" alt="" />
-  </picture>
-</div>
+<code>02 / SELECTED</code>
 
-## 02 · Selected Work / 精选作品
+## 精选作品 · Selected Work
 
 Three projects, kept on purpose.<br>
 只留三个。
 
-| Project / 项目 | What it does / 是什么 | Links / 链接 |
-| :--- | :--- | :--- |
-| **life-timer**<br>生命计时面板 / Life dashboard | Exact age, life progress, birthday countdown, and a life calendar. Pure frontend, zero dependencies.<br>精确年龄、人生进度、生日倒计时、生命周历。纯前端，零依赖。 | [Demo](https://itboy365.github.io/life-timer/) · [Source](https://github.com/itboy365/life-timer) |
-| **yanhua**<br>交互式烟花模拟 / Canvas fireworks | A playable fireworks simulator. Particle system, gravity, and trails — hand-built in Canvas, no libraries.<br>能上手玩的烟花模拟：粒子系统、重力、拖尾，纯 Canvas 手搓，没有第三方库。 | [Demo](https://itboy365.github.io/yanhua/) · [Source](https://github.com/itboy365/yanhua) |
-| **ashare-quant-workbench**<br>A股量化工作台 / A-share quant workbench | A self-hosted quant workbench for A-shares. Docker one-command deploy, strategy resonance, risk control, AI reports, and MCP.<br>自托管 A股量化工作台：Docker 一键部署、策略共振、风控、AI 报告、MCP。 | [Source](https://github.com/itboy365/ashare-quant-workbench) |
+### life-timer / 生命计时面板
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img src="assets/divider-dark.svg" width="100%" alt="" />
-  </picture>
-</div>
+<img src="assets/work-life-timer.svg" width="100%" alt="life-timer — 生命计时面板" />
 
-## 03 · Stack / 技术栈
+精确年龄、人生进度、生日倒计时、生命周历。纯前端，零依赖。<br>
+Exact age, life progress, birthday countdown, and a life calendar. Pure frontend, zero dependencies.
 
-`HTML` `CSS` `JavaScript` `Canvas` `Python` `Flask` `Docker` `MCP`
+**[Demo](https://itboy365.github.io/life-timer/)** · **[Source](https://github.com/itboy365/life-timer)**
+
+### yanhua / 交互式烟花模拟
+
+<img src="assets/work-yanhua.svg" width="100%" alt="yanhua — 交互式烟花模拟" />
+
+能上手玩的烟花模拟：粒子系统、重力、拖尾，纯 Canvas 手搓，没有第三方库。<br>
+A playable fireworks simulator. Particle system, gravity, and trails — hand-built in Canvas, no libraries.
+
+**[Demo](https://itboy365.github.io/yanhua/)** · **[Source](https://github.com/itboy365/yanhua)**
+
+### ashare-quant-workbench / A股量化工作台
+
+<img src="assets/work-quant.svg" width="100%" alt="ashare-quant-workbench — A股量化工作台" />
+
+自托管 A股量化工作台：Docker 一键部署、策略共振、风控、AI 报告、MCP。<br>
+A self-hosted quant workbench for A-shares. Docker one-command deploy, strategy resonance, risk control, AI reports, and MCP.
+
+**[Source](https://github.com/itboy365/ashare-quant-workbench)**
+
+<code>03 / STACK</code>
+
+## 技术栈 · Stack
+
+```text
+FRONTEND  HTML · CSS · JavaScript · Canvas
+BACKEND   Python · Flask
+DEPLOY    Docker · self-hosted
+AI        MCP · reports
+```
 
 Native first. A framework has to earn its place; if something can ship as a single HTML file, it ships as a single HTML file.<br>
 原生优先。框架得先证明自己值得；能用单个 HTML 文件跑起来的，就单个文件跑。
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img src="assets/divider-dark.svg" width="100%" alt="" />
-  </picture>
-</div>
+<code>04 / PRINCIPLES</code>
 
-## 04 · How I Build / 我的做法
+## 我的做法 · How I Build
 
-| Principle / 信条 | In practice / 落地 |
-| :--- | :--- |
-| **Clear structure** / 结构清晰 | Directories, naming, and boundaries are obvious at a glance. 目录、命名、边界，一目了然。 |
-| **Controllable dependencies** / 依赖可控 | Fewer is better. If a dependency doesn't earn its place, it goes. 能少一个依赖，就少一个。 |
-| **Readable docs** / 文档可读 | Written for my future self, six months from now. 写给半年后的自己看。 |
-| **Zero-dependency first** / 零依赖优先 | Native over frameworks, whenever the job allows it. 能用原生，就不上框架。 |
-| **Self-hosted first** / 自托管优先 | Own your data, own your deploy. 数据与部署，尽量自己掌握。 |
+| # | Principle / 信条 | In practice / 落地 |
+| :--- | :--- | :--- |
+| `01` | **Clear structure** / 结构清晰 | Directories, naming, and boundaries are obvious at a glance. 目录、命名、边界，一目了然。 |
+| `02` | **Controllable dependencies** / 依赖可控 | Fewer is better. If a dependency doesn't earn its place, it goes. 能少一个依赖，就少一个。 |
+| `03` | **Readable docs** / 文档可读 | Written for my future self, six months from now. 写给半年后的自己看。 |
+| `04` | **Zero-dependency first** / 零依赖优先 | Native over frameworks, whenever the job allows it. 能用原生，就不上框架。 |
+| `05` | **Self-hosted first** / 自托管优先 | Own your data, own your deploy. 数据与部署，尽量自己掌握。 |
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
-    <img src="assets/divider-dark.svg" width="100%" alt="" />
-  </picture>
-</div>
+<code>05 / CONTACT</code>
 
-## 05 · Contact / 联系
+## 联系 · Contact
 
 Got an idea, or found a bug? Open an issue and say hi.<br>
 有想法，或者发现了问题？开个 Issue 聊聊。
 
-**[GitHub](https://github.com/itboy365)** · **[itboy.top](https://itboy.top)** · **[henlihai.cn](https://henlihai.cn)** · **[admin@itboy.top](mailto:admin@itboy.top)**
+**[GitHub](https://github.com/itboy365)** · **[Open an Issue](https://github.com/itboy365/itboy365/issues)**
 
 If something here saved you a minute, a star is the whole thank-you.<br>
 如果这里的工具帮你省下一分钟，一个 star 就是全部谢意。
