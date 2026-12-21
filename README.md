@@ -127,7 +127,7 @@ Native first. A framework has to earn its place; if something can ship as a sing
 Got an idea, or found a bug? Open an issue and say hi.<br>
 有想法，或者发现了问题？开个 Issue 聊聊。
 
-**[GitHub](https://github.com/itboy365)** · **[itboy.top](https://itboy.top)** · **[henlihai.cn](https://henlihai.cn)** · **[admin@itboy.top](mailto:admin@itboy.top)**
+**[GitHub](https://github.com/itboy365)** · **[Open an Issue](https://github.com/itboy365/itboy365/issues)**
 
 If something here saved you a minute, a star is the whole thank-you.<br>
 如果这里的工具帮你省下一分钟，一个 star 就是全部谢意。
